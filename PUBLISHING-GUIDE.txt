@@ -1,0 +1,59 @@
+SKIN CARE CLINIC - MANUAL BLOG PUBLISHING GUIDE
+================================================
+
+WHAT TO UPLOAD
+--------------
+1. Replace your current root blog.html with this package's blog.html.
+2. Upload the complete blog-assets/ folder into your website root.
+3. Upload the complete blogs/ folder into your website root.
+
+Your article URLs will be:
+- https://www.drniyazahmed.in/blogs/acne-and-pimples/
+- https://www.drniyazahmed.in/blogs/hair-fall/
+- https://www.drniyazahmed.in/blogs/fungal-skin-infections/
+
+HOW TO ADD A NEW ARTICLE (NO JAVASCRIPT EDITING REQUIRED)
+--------------------------------------------------------
+1. Open the blogs/ folder.
+2. Copy one existing article folder, for example acne-and-pimples.
+3. Rename the copied folder using a short URL slug, e.g. melasma.
+4. Open the copied folder's index.html.
+5. Use Find/Replace to change the old article title, slug URL, description,
+   image URL, image alt text, category, dates and article text.
+6. Update the canonical URL in <link rel="canonical">.
+7. Update og:url, og:title, og:description and og:image.
+8. Update the Article JSON-LD headline, description, image, datePublished,
+   dateModified and mainEntityOfPage URL.
+9. Update the BreadcrumbList final item name and URL.
+10. Replace all headings and paragraphs inside <article class="articleContent">.
+11. Keep the medical disclaimer and clinic contact box. Only show a medical
+    reviewer after the clinician has actually reviewed and approved the article.
+12. Add a new card to blog.html by copying one <article class="blogCard"> block.
+    Change its href to blogs/YOUR-SLUG/, category, data-title, data-keywords,
+    image, alt text, date, title, excerpt and reading time.
+13. Add the new article URL to the ItemList JSON-LD in blog.html.
+14. Add the new URL entry from sitemap-blog-urls.xml to your EXISTING sitemap.xml.
+15. Upload the new article folder, updated blog.html and updated sitemap.xml.
+16. In Google Search Console, inspect the new URL and request indexing.
+
+IMPORTANT SEO NOTES
+-------------------
+- Every article has a separate, crawlable URL and canonical tag.
+- Keep article content in the HTML source. Do not load it only with JavaScript.
+- Keep one preferred domain (www or non-www) consistent and redirect the other.
+- Submit your existing sitemap in Google Search Console. Do not overwrite your
+  complete sitemap with sitemap-blog-urls.xml; it is only a list of blog entries.
+- Search Console indexing is not instant and cannot be guaranteed.
+- The sample articles are drafts. Have Dr. Niyaz Ahmed review the medical content
+  before publishing it as clinic-approved guidance.
+- Do not invent credentials, reviewer approvals, patient outcomes or guarantees.
+- Replace stock imagery with properly licensed, relevant images where possible.
+- The pages retain the Google Analytics ID found in the supplied site code:
+  G-YEE68B2EKL. Confirm this is the correct property before deployment.
+
+CURRENT PACKAGE FILES
+---------------------
+blog.html                         Blog directory/listing page
+blog-assets/css/blog.css          Shared styling for listing and article pages
+blogs/<slug>/index.html           One independent article page per folder
+sitemap-blog-urls.xml             URL entries to merge into existing sitemap
