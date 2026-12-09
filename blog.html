@@ -18,54 +18,12 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 
-  <style>
-    :root{--bg:#f6f7f2;--surface:#fff;--surface2:#eef2eb;--ink:#151815;--text:#343a33;--muted:#70786f;--sage:#738b6f;--sageDark:#4f654c;--line:rgba(20,30,20,.10);--soft:rgba(20,30,20,.06);--shadow:0 24px 80px rgba(31,42,31,.10);--shadow2:0 14px 45px rgba(31,42,31,.07);--ease:cubic-bezier(.2,.8,.2,1)}
-    *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:115px}body{font-family:"DM Sans",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;overflow-x:hidden}body.lock{overflow:hidden}a{color:inherit;text-decoration:none}img{display:block;width:100%}button,input{font:inherit}button{cursor:pointer}
-    .header{position:fixed;top:0;left:0;width:100%;z-index:1000;padding:18px 4%;transition:.35s var(--ease)}.header.scrolled{padding:10px 4%}.nav{max-width:1380px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:15px;padding:11px 14px 11px 16px;border:1px solid rgba(255,255,255,.78);background:rgba(255,255,255,.78);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);border-radius:999px;box-shadow:0 10px 35px rgba(20,30,20,.06)}.brand{display:flex;align-items:center;gap:10px;min-width:0}.mark{width:42px;height:42px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font:600 18px "Playfair Display",serif;flex:none}.brand strong{display:block;font:600 16px/1.1 "Playfair Display",serif;white-space:nowrap}.brand small{display:block;margin-top:4px;color:var(--muted);font-size:9px;text-transform:uppercase;letter-spacing:1.55px;white-space:nowrap}.links{display:flex;gap:24px;color:#565d55;font-size:13px}.links a:hover,.links a.active{color:var(--sageDark)}.links a.active{font-weight:700}.navActions{display:flex;gap:8px}.pill{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;padding:11px 16px;font-size:12px;font-weight:700;white-space:nowrap;transition:.25s}.pill.call{background:#fff;border:1px solid var(--line)}.pill.book{background:var(--ink);color:#fff}.pill:hover{transform:translateY(-2px)}.menu{display:none;border:0;background:none;width:42px;height:42px;font-size:23px;color:var(--ink)}.mobileNav{display:none}
-    .pageHero{padding:158px 4.5% 54px}.container{max-width:1380px;margin:auto}.heroInner{display:grid;grid-template-columns:1.1fr .9fr;gap:55px;align-items:center}.kicker{font-size:10px;font-weight:700;letter-spacing:1.8px;text-transform:uppercase;color:var(--sageDark);margin-bottom:16px}.pageHero h1{font:500 clamp(49px,6.5vw,88px)/.96 "Playfair Display",serif;letter-spacing:-3px;max-width:820px}.pageHero h1 em{font-style:normal;color:var(--sageDark)}.heroText{max-width:650px;color:var(--muted);font-size:16px;margin-top:22px}.heroNote{display:flex;gap:10px;align-items:center;margin-top:24px;color:var(--muted);font-size:11px}.heroNote span{width:8px;height:8px;border-radius:50%;background:var(--sage)}.heroVisual{min-height:290px;border-radius:35px;overflow:hidden;position:relative;background:#dfe7dc;box-shadow:var(--shadow2)}.heroVisual img{height:330px;object-fit:cover;filter:saturate(.78)}.heroVisual:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(16,25,17,.48))}.heroVisualText{position:absolute;z-index:1;left:26px;bottom:23px;color:white}.heroVisualText small{font-size:9px;text-transform:uppercase;letter-spacing:1.5px}.heroVisualText strong{display:block;font:500 28px/1.1 "Playfair Display",serif;margin-top:5px}
-    .blogSection{padding:24px 4.5% 110px}.blogTop{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:28px}.sectionTitle{font:500 clamp(35px,4.5vw,57px)/1 "Playfair Display",serif;letter-spacing:-1.8px}.sectionIntro{color:var(--muted);font-size:13px;margin-top:10px;max-width:620px}.searchBox{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:0 17px;width:min(100%,310px);height:49px;box-shadow:0 8px 25px rgba(20,30,20,.035)}.searchBox svg{width:17px;height:17px;stroke:#778174;flex:none}.searchBox input{border:0;outline:0;background:transparent;width:100%;font-size:12px;color:var(--ink)}.filters{display:flex;flex-wrap:wrap;gap:9px;margin:24px 0 27px}.filter{border:1px solid var(--line);background:rgba(255,255,255,.72);color:#626b60;padding:10px 16px;border-radius:999px;font-size:11px;font-weight:600;transition:.25s}.filter:hover,.filter.active{background:var(--ink);border-color:var(--ink);color:#fff}.resultLine{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:11px;margin-bottom:14px}.blogList{display:grid;gap:19px}.blogCard{display:grid;grid-template-columns:300px 1fr;background:#fff;border:1px solid var(--soft);border-radius:29px;overflow:hidden;box-shadow:0 10px 35px rgba(31,42,31,.035);transition:.35s var(--ease)}.blogCard:hover{transform:translateY(-3px);box-shadow:var(--shadow2)}.cardImage{min-height:245px;position:relative;overflow:hidden;background:#e8ede5}.cardImage img{height:100%;min-height:245px;object-fit:cover;transition:transform .6s var(--ease)}.blogCard:hover .cardImage img{transform:scale(1.035)}.categoryLabel{position:absolute;left:17px;top:17px;padding:8px 11px;border-radius:999px;background:rgba(255,255,255,.91);backdrop-filter:blur(12px);font-size:9px;font-weight:700;letter-spacing:.7px;text-transform:uppercase;color:var(--sageDark)}.cardBody{padding:28px 32px;display:flex;flex-direction:column;align-items:flex-start}.meta{display:flex;flex-wrap:wrap;gap:12px;color:#899087;font-size:10px}.meta span+span:before{content:"·";margin-right:12px;color:#b0b7ad}.cardBody h2{font:500 clamp(25px,2.7vw,36px)/1.12 "Playfair Display",serif;letter-spacing:-.6px;margin-top:13px;max-width:850px}.excerpt{color:var(--muted);font-size:13px;line-height:1.75;margin-top:12px;max-width:850px}.cardBottom{display:flex;align-items:center;justify-content:space-between;gap:15px;width:100%;margin-top:auto;padding-top:20px}.readButton{display:inline-flex;align-items:center;gap:9px;border:0;background:none;color:var(--sageDark);font-size:12px;font-weight:700;padding:5px 0}.readButton span{font-size:18px;transition:transform .25s}.readButton:hover span{transform:translateX(4px)}.readTime{font-size:10px;color:#90978e}.emptyState{display:none;text-align:center;padding:55px 20px;background:#fff;border:1px dashed var(--line);border-radius:25px;color:var(--muted)}
-    .articlePanel{display:none;background:#fff;border:1px solid var(--soft);border-radius:28px;margin-top:18px;padding:clamp(23px,4vw,48px);box-shadow:var(--shadow2);animation:panelIn .35s ease}.articlePanel.open{display:block}@keyframes panelIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}.articlePanel h3{font:500 27px/1.15 "Playfair Display",serif;margin:25px 0 10px}.articlePanel h4{font-size:15px;margin:20px 0 7px}.articlePanel p,.articlePanel li{font-size:14px;color:#596158;line-height:1.85}.articlePanel p+p{margin-top:12px}.articlePanel ul{padding-left:22px;margin:10px 0}.articlePanel .articleLead{font-size:16px;color:#394338;line-height:1.8}.articlePanel .disclaimer{background:#f0f3ed;border-left:3px solid var(--sage);padding:15px 17px;border-radius:0 14px 14px 0;margin-top:25px;font-size:11px;color:#626c60}.articlePanel .clinicBox{margin-top:28px;padding:24px;border-radius:20px;background:#171b17;color:#fff;display:flex;justify-content:space-between;gap:20px;align-items:center}.clinicBox h3{color:#fff;margin:0;font-size:25px}.clinicBox p{color:#c0c8bd;font-size:11px;margin-top:7px}.clinicActions{display:flex;flex-wrap:wrap;gap:8px}.clinicActions a{display:inline-flex;padding:11px 15px;border-radius:999px;background:#fff;color:#171b17;font-size:11px;font-weight:700;white-space:nowrap}.clinicActions a.dark{background:#70866b;color:white}.articleFooter{border-top:1px solid var(--line);margin-top:27px;padding-top:17px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;color:var(--muted);font-size:10px}.closeArticle{border:1px solid var(--line);background:#fff;padding:9px 13px;border-radius:999px;font-size:11px;font-weight:700;color:#596158}
-    .medicalNote{padding:0 4.5% 100px}.notePanel{max-width:1380px;margin:auto;background:#edf1e9;border-radius:32px;padding:35px 40px;display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center}.notePanel h2{font:500 30px/1.1 "Playfair Display",serif}.notePanel p{font-size:12px;color:var(--muted);margin-top:9px;max-width:760px}.notePanel a{display:inline-flex;background:var(--ink);color:#fff;padding:14px 19px;border-radius:999px;font-size:12px;font-weight:700;white-space:nowrap}
-    .footer{padding:38px 4.5%;border-top:1px solid var(--line)}.footerRow{max-width:1380px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:20px}.footerBrand{font:600 22px "Playfair Display",serif}.footerSub,.copy{font-size:10px;color:var(--muted)}.footerSub a:hover{color:var(--sageDark)}.float{position:fixed;right:18px;bottom:18px;z-index:900;display:flex;flex-direction:column;gap:9px}.float a{width:53px;height:53px;border-radius:50%;display:grid;place-items:center;box-shadow:0 12px 30px rgba(0,0,0,.14);color:#fff;font-size:19px}.float .book{background:#667d61}.float .call{background:#171b17}
-    @media(max-width:1000px){.links{display:none}.menu{display:block}.navActions{display:none}.mobileNav{position:absolute;top:72px;left:8px;right:8px;padding:22px;display:none;flex-direction:column;gap:7px;background:rgba(255,255,255,.96);backdrop-filter:blur(22px);border:1px solid var(--line);border-radius:26px;box-shadow:var(--shadow)}.mobileNav.open{display:flex}.mobileNav a{padding:13px 10px;border-radius:14px}.mobileNav a:hover{background:#f2f4ef}.heroInner{grid-template-columns:1fr;gap:30px}.heroVisual{max-width:720px;width:100%}.heroVisual img{height:300px}.blogTop{align-items:flex-start;flex-direction:column}.searchBox{width:100%;max-width:440px}.blogCard{grid-template-columns:245px 1fr}.cardBody{padding:24px}.clinicBox{align-items:flex-start;flex-direction:column}.notePanel{grid-template-columns:1fr}.notePanel a{justify-self:start}}
-    @media(max-width:650px){.header{padding:11px 3%}.header.scrolled{padding:8px 3%}.nav{padding:10px 11px}.mark{width:38px;height:38px}.brand strong{font-size:14px}.brand small{font-size:7px;letter-spacing:1px}.pageHero{padding:125px 5% 40px}.pageHero h1{font-size:53px;letter-spacing:-2.5px}.heroText{font-size:14px}.heroVisual{border-radius:25px;min-height:230px}.heroVisual img{height:245px}.blogSection{padding:25px 5% 75px}.sectionTitle{font-size:42px}.blogCard{grid-template-columns:1fr;border-radius:23px}.cardImage,.cardImage img{min-height:205px;height:205px}.cardBody{padding:22px}.cardBody h2{font-size:29px}.excerpt{font-size:12px}.cardBottom{padding-top:16px}.articlePanel{padding:22px 18px;border-radius:22px}.articlePanel p,.articlePanel li{font-size:13px}.articlePanel .clinicBox{padding:20px}.clinicBox h3{font-size:23px}.medicalNote{padding:0 5% 70px}.notePanel{padding:27px 23px;border-radius:24px}.notePanel h2{font-size:27px}.footerRow{flex-direction:column;align-items:flex-start}.float{right:12px;bottom:12px}.float a{width:49px;height:49px}}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
-  </style>
+  <link rel="stylesheet" href="blog-assets/css/blog.css">
 
   <!-- Local business information. Keep details consistent with the clinic's verified public profile. -->
-  <script type="application/ld+json">
-  {
-    "@context":"https://schema.org",
-    "@type":"MedicalClinic",
-    "name":"Skin Care Clinic",
-    "url":"https://www.drniyazahmed.in/",
-    "telephone":"+91-9303214285",
-    "address":{
-      "@type":"PostalAddress",
-      "streetAddress":"1st Floor, Near Punjabi Gurudwara, Beside Krishna Mandir, Post Office Dalsagar",
-      "addressLocality":"Seoni",
-      "addressRegion":"Madhya Pradesh",
-        "addressCountry":"IN"
-    },
-  }
-  </script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MedicalClinic", "name": "Skin Care Clinic", "url": "https://www.drniyazahmed.in/", "telephone": "+91-9303214285", "address": {"@type": "PostalAddress", "streetAddress": "1st Floor, Near Punjabi Gurudwara, Beside Krishna Mandir, Post Office Dalsagar", "addressLocality": "Seoni", "addressRegion": "Madhya Pradesh", "postalCode": "480661", "addressCountry": "IN"}}</script>
   <!-- ItemList describes the article cards shown on this listing page. Individual article URLs should later have their own Article markup. -->
-  <script type="application/ld+json" id="articleListSchema">
-  {
-    "@context":"https://schema.org",
-    "@type":"CollectionPage",
-    "name":"Skin Health Articles | Skin Care Clinic, Seoni",
-    "url":"https://www.drniyazahmed.in/blog.html",
-    "mainEntity":{
-      "@type":"ItemList",
-      "itemListElement":[
-        {"@type":"ListItem","position":1,"name":"Acne and Pimples: Causes, Types and Treatment Options","url":"https://www.drniyazahmed.in/blog.html#article-acne"},
-        {"@type":"ListItem","position":2,"name":"Hair Fall: Common Causes and When to Seek Advice","url":"https://www.drniyazahmed.in/blog.html#article-hairfall"},
-        {"@type":"ListItem","position":3,"name":"Fungal Skin Infections: Symptoms and Prevention","url":"https://www.drniyazahmed.in/blog.html#article-fungal"}
-      ]
-    }
-  }
-  </script>
+  <script type="application/ld+json" id="articleListSchema">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Skin Health Articles | Skin Care Clinic, Seoni", "url": "https://www.drniyazahmed.in/blog.html", "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Acne and Pimples: Causes, Types and Treatment Options", "url": "https://www.drniyazahmed.in/blogs/acne-and-pimples/"}, {"@type": "ListItem", "position": 2, "name": "Hair Fall: Common Causes and When to Seek Advice", "url": "https://www.drniyazahmed.in/blogs/hair-fall/"}, {"@type": "ListItem", "position": 3, "name": "Fungal Skin Infections: Symptoms, Causes and Prevention", "url": "https://www.drniyazahmed.in/blogs/fungal-skin-infections/"}]}}</script>
 </head>
 <body>
   <!-- NAVBAR: kept in the same style and structure as the supplied main website. -->
@@ -105,7 +63,7 @@
     <section class="blogSection" aria-labelledby="articles-heading">
       <div class="container">
         <div class="blogTop">
-          <div><div class="kicker">Explore the journal</div><h2 class="sectionTitle" id="articles-heading">Latest articles & insights.</h2><p class="sectionIntro">Browse by concern or search for a topic. Select an article to expand the full reading view, including clinic details and appointment options.</p></div>
+          <div><div class="kicker">Explore the journal</div><h2 class="sectionTitle" id="articles-heading">Latest articles & insights.</h2><p class="sectionIntro">Browse by concern or search for a topic. Select an article to open its own dedicated, shareable page with full information and clinic contact options.</p></div>
           <label class="searchBox" aria-label="Search articles">
             <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
             <input type="search" id="blogSearch" placeholder="Search acne, hair fall, allergy..." autocomplete="off">
@@ -139,87 +97,24 @@
         ================================================================= -->
 
         <div class="blogList" id="blogList">
-          <!-- ARTICLE 1: Duplicate this card + its articlePanel to publish another post. -->
-          <article class="blogCard" id="card-acne" data-category="skin" data-title="Acne and Pimples Causes Types Treatment" data-keywords="acne pimples blackheads whiteheads oily skin breakouts acne scars seoni">
-            <div class="cardImage"><img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1000&q=85" alt="Close-up editorial image illustrating acne-prone skin" loading="lazy"><span class="categoryLabel">Skin concerns</span></div>
-            <div class="cardBody">
-              <div class="meta"><span>Skin health</span><span>Updated: 09 December 2026</span><span>5 min read</span></div>
-              <h2>Acne and Pimples: Causes, Types and Treatment Options</h2>
-              <p class="excerpt">Acne can appear as blackheads, whiteheads, inflamed pimples or deeper painful spots. Learn about common contributing factors, everyday skin-care habits and when a clinical assessment may help.</p>
-              <div class="cardBottom"><button class="readButton" type="button" data-open="article-acne" aria-controls="article-acne" aria-expanded="false">Read full article <span>↗</span></button><span class="readTime">A practical skin-health guide</span></div>
-            </div>
-          </article>
-          <section class="articlePanel" id="article-acne" aria-label="Full article: Acne and Pimples">
-            <div class="kicker">Skin concerns · Acne</div>
-            <p class="articleLead">Acne is a common skin condition that develops when hair follicles become blocked with oil and dead skin cells. It can affect the face, chest, shoulders and back. The type and severity can vary from person to person.</p>
-            <h3>What can contribute to acne?</h3>
-            <p>Acne is influenced by several factors, including excess oil production, blocked follicles, changes in hormones, inflammation and acne-associated bacteria. Family history and some medicines may also play a role. Acne is not simply caused by poor hygiene.</p>
-            <h3>Common forms of acne</h3>
-            <ul><li><strong>Blackheads:</strong> open clogged pores that appear dark.</li><li><strong>Whiteheads:</strong> closed clogged pores that appear as small, pale bumps.</li><li><strong>Papules and pustules:</strong> inflamed bumps, sometimes containing pus.</li><li><strong>Nodules and cyst-like lesions:</strong> deeper, often painful spots that may increase the risk of scarring.</li></ul>
-            <h3>Everyday skin-care habits</h3>
-            <p>Use a gentle cleanser, avoid harsh scrubbing and choose products labelled non-comedogenic when possible. Avoid repeatedly picking or squeezing spots, as this can worsen inflammation and increase the chance of marks or scars. A simple, consistent routine is usually more useful than frequently changing products.</p>
-            <h3>When should you seek medical advice?</h3>
-            <p>Consider a consultation if acne is painful, widespread, leaving scars, affecting your confidence or not improving with basic skin-care measures. A clinician can assess the type of acne, discuss suitable options and explain what results and timelines may realistically look like.</p>
-            <h3>Frequently asked questions</h3>
-            <h4>Does eating oily food directly cause acne?</h4><p>Acne is multifactorial. Diet may affect some people, but oily food alone is not a universal cause. Avoid restrictive diets without a clear reason.</p>
-            <h4>Should I squeeze pimples?</h4><p>No. Picking or squeezing can worsen inflammation and increase the risk of marks, infection or scarring.</p>
-            <h4>Can acne be treated?</h4><p>Many forms of acne can be improved with an appropriate plan. The best approach depends on the type, severity, medical history and individual skin.</p>
-            <div class="disclaimer"><strong>Medical information notice:</strong> This article is for general education only. It does not diagnose a condition or replace advice from a qualified healthcare professional. Do not start, stop or change medicines based only on online information.</div>
-            <div class="clinicBox"><div><h3>Need advice about a skin concern?</h3><p>Contact Skin Care Clinic, Seoni, to enquire about a consultation with Dr. Niyaz Ahmed.</p></div><div class="clinicActions"><a class="dark" href="tel:+919303214285">Call the clinic</a><a href="https://wa.me/919303214285" target="_blank" rel="noopener noreferrer">WhatsApp</a></div></div>
-            <div class="articleFooter"><span>Medical content review: Pending clinician approval · Skin Care Clinic, Seoni</span><span>Published: 09 December 2026</span></div>
-          </section>
-
-          <!-- ARTICLE 2 -->
-          <article class="blogCard" id="card-hairfall" data-category="hair" data-title="Hair Fall Common Causes When Seek Advice" data-keywords="hair fall hair loss scalp thinning alopecia seoni">
-            <div class="cardImage"><img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=85" alt="Hair care editorial image representing hair and scalp health" loading="lazy"><span class="categoryLabel">Hair & scalp</span></div>
-            <div class="cardBody">
-              <div class="meta"><span>Hair health</span><span>Updated: 09 December 2026</span><span>4 min read</span></div>
-              <h2>Hair Fall: Common Causes and When to Seek Advice</h2>
-              <p class="excerpt">Hair shedding can change with stress, illness, nutrition, hormones and other factors. Understand common patterns of hair fall and why identifying the cause matters before choosing a treatment.</p>
-              <div class="cardBottom"><button class="readButton" type="button" data-open="article-hairfall" aria-controls="article-hairfall" aria-expanded="false">Read full article <span>↗</span></button><span class="readTime">A practical hair-health guide</span></div>
-            </div>
-          </article>
-          <section class="articlePanel" id="article-hairfall" aria-label="Full article: Hair Fall">
-            <div class="kicker">Hair & scalp · Hair fall</div>
-            <p class="articleLead">Noticing more hair on a comb, pillow or in the shower can be worrying. Some daily hair shedding is normal, but a noticeable or persistent change may have several possible explanations.</p>
-            <h3>Common reasons for increased hair shedding</h3>
-            <p>Hair shedding may be associated with recent fever or illness, physical or emotional stress, childbirth, changes in nutrition, thyroid or other medical conditions, certain medicines, hereditary hair loss and scalp disorders. Different causes can look similar, so the pattern and timing are important.</p>
-            <h3>What information is useful?</h3>
-            <ul><li>When the hair fall started and whether it was sudden or gradual.</li><li>Whether thinning is general or concentrated in particular areas.</li><li>Recent illness, major stress, dietary changes or new medicines.</li><li>Scalp symptoms such as itching, scaling, redness or pain.</li><li>Family history of patterned hair loss.</li></ul>
-            <h3>Care while you investigate the cause</h3>
-            <p>Handle wet hair gently, avoid hairstyles that pull tightly, limit excessive heat and harsh chemical treatments, and maintain a balanced diet. Be cautious with supplements or advertised hair-growth products: they are not suitable for everyone and do not address every cause of hair loss.</p>
-            <h3>When should you consult a clinician?</h3>
-            <p>Seek assessment for sudden, patchy, persistent or rapidly worsening hair loss, or if hair loss occurs with scalp pain, inflammation, scaling or other symptoms. A clinician may review your history and scalp and decide whether further tests are appropriate.</p>
-            <div class="disclaimer"><strong>Medical information notice:</strong> This article is for general education only and is not a diagnosis or personalised treatment plan. Avoid self-prescribing medicines or supplements for hair loss.</div>
-            <div class="clinicBox"><div><h3>Concerned about hair fall?</h3><p>Contact Skin Care Clinic, Seoni, to enquire about a consultation with Dr. Niyaz Ahmed.</p></div><div class="clinicActions"><a class="dark" href="tel:+919303214285">Call the clinic</a><a href="https://wa.me/919303214285" target="_blank" rel="noopener noreferrer">WhatsApp</a></div></div>
-            <div class="articleFooter"><span>Medical content review: Pending clinician approval · Skin Care Clinic, Seoni</span><span>Published: 09 December 2026</span></div>
-          </section>
-
-          <!-- ARTICLE 3 -->
-          <article class="blogCard" id="card-fungal" data-category="infection" data-title="Fungal Skin Infection Symptoms Prevention" data-keywords="fungal infection ringworm itching rash tinea skin infection seoni">
-            <div class="cardImage"><img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1000&q=85" alt="Clinical healthcare editorial image for skin infection awareness" loading="lazy"><span class="categoryLabel">Skin infections</span></div>
-            <div class="cardBody">
-              <div class="meta"><span>Skin health</span><span>Updated: 09 December 2026</span><span>5 min read</span></div>
-              <h2>Fungal Skin Infections: Symptoms, Causes and Prevention</h2>
-              <p class="excerpt">Some fungal infections affect the skin, feet, groin or scalp and may cause itching, scaling or a spreading rash. Learn about common ways they spread and why correct identification is important.</p>
-              <div class="cardBottom"><button class="readButton" type="button" data-open="article-fungal" aria-controls="article-fungal" aria-expanded="false">Read full article <span>↗</span></button><span class="readTime">A practical skin-health guide</span></div>
-            </div>
-          </article>
-          <section class="articlePanel" id="article-fungal" aria-label="Full article: Fungal Skin Infections">
-            <div class="kicker">Skin infections · Fungal infections</div>
-            <p class="articleLead">Fungal skin infections are caused by fungi that can grow on the skin, hair or nails. Depending on the area affected, they may cause itching, scaling, redness, cracking or patches with a changing border.</p>
-            <h3>How can fungal infections spread?</h3>
-            <p>Some fungal infections can spread through direct skin contact, shared personal items, contaminated surfaces or contact with infected animals. Warm, moist areas of skin can make some infections more likely to develop.</p>
-            <h3>Helpful prevention habits</h3>
-            <ul><li>Keep skin folds and feet clean and dry.</li><li>Change out of damp clothing and socks promptly.</li><li>Avoid sharing towels, clothing, footwear or grooming items.</li><li>Wear footwear in shared wet areas such as public changing rooms.</li><li>Wash towels and clothing regularly, especially during an active infection.</li></ul>
-            <h3>Why correct diagnosis matters</h3>
-            <p>Several skin conditions can resemble a fungal infection, including eczema and other inflammatory rashes. Treatment depends on the affected body area, extent of the condition and the person's medical history. Using the wrong cream, particularly a steroid-containing combination without medical guidance, can mask or worsen some fungal infections.</p>
-            <h3>When should you seek medical advice?</h3>
-            <p>Arrange an assessment if a rash is spreading, recurring, affecting the scalp or nails, causing significant discomfort or not improving. Seek prompt care if the affected area becomes very painful, hot, rapidly swollen or is accompanied by fever.</p>
-            <div class="disclaimer"><strong>Medical information notice:</strong> This article is for general education only. A rash cannot be reliably diagnosed from this article or a photograph alone. Do not use prescription or combination creams without appropriate medical advice.</div>
-            <div class="clinicBox"><div><h3>Have a persistent skin rash?</h3><p>Contact Skin Care Clinic, Seoni, to enquire about a consultation with Dr. Niyaz Ahmed.</p></div><div class="clinicActions"><a class="dark" href="tel:+919303214285">Call the clinic</a><a href="https://wa.me/919303214285" target="_blank" rel="noopener noreferrer">WhatsApp</a></div></div>
-            <div class="articleFooter"><span>Medical content review: Pending clinician approval · Skin Care Clinic, Seoni</span><span>Published: 09 December 2026</span></div>
-          </section>
+          <article class="blogCard" id="card-acne-and-pimples" data-category="skin" data-title="Acne and Pimples: Causes, Types and Treatment Options" data-keywords="acne pimples blackheads whiteheads oily skin breakouts acne scars seoni">
+            <a class="cardImage" href="blogs/acne-and-pimples/" aria-label="Read Acne and Pimples: Causes, Types and Treatment Options"><img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1000&q=85" alt="Close-up editorial image illustrating acne-prone skin" loading="lazy"><span class="categoryLabel">Skin concerns</span></a>
+            <div class="cardBody"><div class="meta"><span>Skin concerns</span><span>Updated: 09 December 2026</span><span>5 min read</span></div>
+              <h2><a href="blogs/acne-and-pimples/">Acne and Pimples: Causes, Types and Treatment Options</a></h2><p class="excerpt">Acne can appear as blackheads, whiteheads, inflamed pimples or deeper painful spots. Learn about common contributing factors, everyday skin-care habits and when a clinical assessment may help.</p>
+              <div class="cardBottom"><a class="readButton" href="blogs/acne-and-pimples/">Read full article <span>↗</span></a><span class="readTime">Dedicated article page</span></div>
+            </div></article>
+          <article class="blogCard" id="card-hair-fall" data-category="hair" data-title="Hair Fall: Common Causes and When to Seek Advice" data-keywords="hair fall hair loss scalp thinning alopecia seoni">
+            <a class="cardImage" href="blogs/hair-fall/" aria-label="Read Hair Fall: Common Causes and When to Seek Advice"><img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=85" alt="Hair care editorial image representing hair and scalp health" loading="lazy"><span class="categoryLabel">Hair &amp; scalp</span></a>
+            <div class="cardBody"><div class="meta"><span>Hair &amp; scalp</span><span>Updated: 09 December 2026</span><span>4 min read</span></div>
+              <h2><a href="blogs/hair-fall/">Hair Fall: Common Causes and When to Seek Advice</a></h2><p class="excerpt">Hair shedding can change with stress, illness, nutrition, hormones and other factors. Understand common patterns of hair fall and why identifying the cause matters before choosing a treatment.</p>
+              <div class="cardBottom"><a class="readButton" href="blogs/hair-fall/">Read full article <span>↗</span></a><span class="readTime">Dedicated article page</span></div>
+            </div></article>
+          <article class="blogCard" id="card-fungal-skin-infections" data-category="infection" data-title="Fungal Skin Infections: Symptoms, Causes and Prevention" data-keywords="fungal infection ringworm itching rash tinea skin infection seoni">
+            <a class="cardImage" href="blogs/fungal-skin-infections/" aria-label="Read Fungal Skin Infections: Symptoms, Causes and Prevention"><img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1000&q=85" alt="Clinical healthcare editorial image for skin infection awareness" loading="lazy"><span class="categoryLabel">Skin infections</span></a>
+            <div class="cardBody"><div class="meta"><span>Skin infections</span><span>Updated: 09 December 2026</span><span>5 min read</span></div>
+              <h2><a href="blogs/fungal-skin-infections/">Fungal Skin Infections: Symptoms, Causes and Prevention</a></h2><p class="excerpt">Some fungal infections affect the skin, feet, groin or scalp and may cause itching, scaling or a spreading rash. Learn about common ways they spread and why correct identification is important.</p>
+              <div class="cardBottom"><a class="readButton" href="blogs/fungal-skin-infections/">Read full article <span>↗</span></a><span class="readTime">Dedicated article page</span></div>
+            </div></article>
         </div>
         <div class="emptyState" id="emptyState">No articles match that search. Try another keyword or choose “All topics”.</div>
       </div>
@@ -241,74 +136,15 @@
 
   <script>
     (()=>{
-      const header=document.getElementById('header');
-      const menu=document.getElementById('menu');
-      const mobile=document.getElementById('mobileNav');
-      const search=document.getElementById('blogSearch');
-      const cards=[...document.querySelectorAll('.blogCard')];
-      const filters=[...document.querySelectorAll('.filter')];
-      const empty=document.getElementById('emptyState');
-      const resultCount=document.getElementById('resultCount');
-      let activeCategory='all';
-
-      window.addEventListener('scroll',()=>header.classList.toggle('scrolled',window.scrollY>25),{passive:true});
-      menu.addEventListener('click',()=>{
-        const open=mobile.classList.toggle('open');
-        document.body.classList.toggle('lock',open);
-        menu.textContent=open?'×':'☰';
-        menu.setAttribute('aria-expanded',String(open));
-      });
-      mobile.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
-        mobile.classList.remove('open');document.body.classList.remove('lock');
-        menu.textContent='☰';menu.setAttribute('aria-expanded','false');
-      }));
-
-      function filterCards(){
-        const q=search.value.trim().toLowerCase();let visible=0;
-        cards.forEach(card=>{
-          const text=(card.dataset.title+' '+card.dataset.keywords+' '+card.textContent).toLowerCase();
-          const categoryMatch=activeCategory==='all'||card.dataset.category===activeCategory;
-          const searchMatch=!q||text.includes(q);
-          const show=categoryMatch&&searchMatch;
-          card.hidden=!show;
-          const panel=document.getElementById(card.querySelector('[data-open]').dataset.open);
-          if(!show){panel.classList.remove('open');card.querySelector('[data-open]').setAttribute('aria-expanded','false');}
-          if(show)visible++;
-        });
-        resultCount.textContent=`Showing ${visible} article${visible===1?'':'s'}`;
-        empty.style.display=visible?'none':'block';
-      }
-      filters.forEach(button=>button.addEventListener('click',()=>{
-        activeCategory=button.dataset.filter;
-        filters.forEach(b=>{const selected=b===button;b.classList.toggle('active',selected);b.setAttribute('aria-pressed',String(selected));});
-        filterCards();
-      }));
-      search.addEventListener('input',filterCards);
-
-      document.querySelectorAll('[data-open]').forEach(button=>button.addEventListener('click',()=>{
-        const panel=document.getElementById(button.dataset.open);
-        const willOpen=!panel.classList.contains('open');
-        document.querySelectorAll('.articlePanel').forEach(p=>p.classList.remove('open'));
-        document.querySelectorAll('[data-open]').forEach(b=>b.setAttribute('aria-expanded','false'));
-        if(willOpen){panel.classList.add('open');button.setAttribute('aria-expanded','true');history.replaceState(null,'','#'+panel.id);setTimeout(()=>panel.scrollIntoView({behavior:'smooth',block:'start'}),40);}
-        else{history.replaceState(null,'',location.pathname+location.search);}
-      }));
-
-      // Allow an article panel to open when its hash URL is visited directly.
-      function openHashArticle(){
-        const id=location.hash.slice(1);
-        const panel=document.getElementById(id);
-        if(panel&&panel.classList.contains('articlePanel')){
-          panel.classList.add('open');
-          const card=panel.previousElementSibling;
-          const button=card&&card.querySelector('[data-open]');
-          if(button)button.setAttribute('aria-expanded','true');
-          setTimeout(()=>panel.scrollIntoView({behavior:'smooth',block:'start'}),120);
-        }
-      }
-      window.addEventListener('hashchange',openHashArticle);
-      openHashArticle();
-      document.getElementById('year').textContent=new Date().getFullYear();
+      const header=document.getElementById('header'),menu=document.getElementById('menu'),mobile=document.getElementById('mobileNav');
+      const search=document.getElementById('blogSearch'),cards=[...document.querySelectorAll('.blogCard')],filters=[...document.querySelectorAll('.filter')];
+      const empty=document.getElementById('emptyState'),resultCount=document.getElementById('resultCount');let activeCategory='all';
+      window.addEventListener('scroll',()=>header.classList.toggle('scrolled',window.scrollY>25),{{passive:true}});
+      menu.addEventListener('click',()=>{const open=mobile.classList.toggle('open');document.body.classList.toggle('lock',open);menu.textContent=open?'×':'☰';menu.setAttribute('aria-expanded',String(open));});
+      mobile.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{mobile.classList.remove('open');document.body.classList.remove('lock');menu.textContent='☰';menu.setAttribute('aria-expanded','false');}));
+      function filterCards(){const q=search.value.trim().toLowerCase();let visible=0;cards.forEach(card=>{const text=(card.dataset.title+' '+card.dataset.keywords+' '+card.textContent).toLowerCase();const show=(activeCategory==='all'||card.dataset.category===activeCategory)&&(!q||text.includes(q));card.hidden=!show;if(show)visible++;});resultCount.textContent=`Showing ${visible} article${visible===1?'':'s'}`;empty.style.display=visible?'none':'block';}
+      filters.forEach(button=>button.addEventListener('click',()=>{activeCategory=button.dataset.filter;filters.forEach(b=>{const selected=b===button;b.classList.toggle('active',selected);b.setAttribute('aria-pressed',String(selected));});filterCards();}));
+      search.addEventListener('input',filterCards);document.getElementById('year').textContent=new Date().getFullYear();
     })();
   </script>
 
